@@ -1,0 +1,2 @@
+# brain-tumour-detection
+python --version,py -m pip install -r requirements.txt,py app.py
